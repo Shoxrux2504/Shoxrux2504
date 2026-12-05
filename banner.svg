@@ -1,0 +1,150 @@
+<svg width="1000" height="220" viewBox="0 0 1000 220" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="shootGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#fde047" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="shootWhite" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="shootBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      fill: #ffffff;
+      text-anchor: middle;
+      letter-spacing: 3px;
+      animation: textGlow 4s ease-in-out infinite alternate;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 400;
+      fill: #f59e0b;
+      text-anchor: middle;
+      letter-spacing: 1.5px;
+    }
+    .line { stroke: rgba(245, 158, 11, 0.22); stroke-width: 1; }
+    .line-white { stroke: rgba(255, 255, 255, 0.14); stroke-width: 1; }
+    .star-fast { animation: twinkle 2.4s ease-in-out infinite alternate; }
+    .star-med { animation: twinkle 3.8s ease-in-out infinite alternate; }
+    .star-slow { animation: twinkle 5.5s ease-in-out infinite alternate; }
+    .fly-right-1 { animation: flyRight 14s linear infinite; }
+    .fly-right-2 { animation: flyRight 19s linear infinite; }
+    .fly-up-1 { animation: flyUp 15s linear infinite; }
+    .shooting-1 { animation: shoot1 5s ease-in infinite; }
+    .shooting-2 { animation: shoot2 7s ease-in infinite; animation-delay: 2.3s; }
+    .shooting-3 { animation: shoot3 6s ease-in infinite; animation-delay: 4.1s; }
+    .cluster-left { animation: driftLeft 9s ease-in-out infinite alternate; }
+    .cluster-right { animation: driftRight 11s ease-in-out infinite alternate; }
+
+    @keyframes twinkle {
+      0% { opacity: 0.15; transform: scale(0.8); }
+      100% { opacity: 1; transform: scale(1.25); }
+    }
+    @keyframes flyRight {
+      0% { transform: translateX(-50px); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.9; }
+      100% { transform: translateX(1050px); opacity: 0; }
+    }
+    @keyframes flyUp {
+      0% { transform: translateY(230px); opacity: 0; }
+      20% { opacity: 0.85; }
+      80% { opacity: 0.85; }
+      100% { transform: translateY(-20px); opacity: 0; }
+    }
+    @keyframes shoot1 {
+      0% { transform: translate(-150px, -40px) rotate(18deg); opacity: 0; }
+      10% { opacity: 1; }
+      35% { transform: translate(650px, 210px) rotate(18deg); opacity: 0; }
+      100% { transform: translate(650px, 210px) rotate(18deg); opacity: 0; }
+    }
+    @keyframes shoot2 {
+      0% { transform: translate(250px, -50px) rotate(22deg); opacity: 0; }
+      10% { opacity: 1; }
+      30% { transform: translate(1050px, 240px) rotate(22deg); opacity: 0; }
+      100% { transform: translate(1050px, 240px) rotate(22deg); opacity: 0; }
+    }
+    @keyframes shoot3 {
+      0% { transform: translate(450px, -30px) rotate(15deg); opacity: 0; }
+      12% { opacity: 1; }
+      38% { transform: translate(1150px, 160px) rotate(15deg); opacity: 0; }
+      100% { transform: translate(1150px, 160px) rotate(15deg); opacity: 0; }
+    }
+    @keyframes driftLeft {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(18px, -12px); }
+    }
+    @keyframes driftRight {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(-20px, 14px); }
+    }
+    @keyframes textGlow {
+      0% { opacity: 0.92; }
+      100% { opacity: 1; filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.35)); }
+    }
+  </style>
+
+  <rect x="1" y="1" width="998" height="218" class="bg" rx="12"/>
+
+  <g class="shooting-1">
+    <rect x="0" y="0" width="95" height="2" fill="url(#shootGold)" rx="1"/>
+    <circle cx="95" cy="1" r="2.4" fill="#fde047"/>
+  </g>
+  <g class="shooting-2">
+    <rect x="0" y="0" width="110" height="2" fill="url(#shootWhite)" rx="1"/>
+    <circle cx="110" cy="1" r="2.2" fill="#ffffff"/>
+  </g>
+  <g class="shooting-3">
+    <rect x="0" y="0" width="80" height="1.5" fill="url(#shootBlue)" rx="1"/>
+    <circle cx="80" cy="0.75" r="2" fill="#93c5fd"/>
+  </g>
+
+  <circle cx="0" cy="40" r="1.8" fill="#f59e0b" class="fly-right-1"/>
+  <circle cx="0" cy="175" r="2" fill="#38bdf8" class="fly-right-2"/>
+  <circle cx="220" cy="0" r="1.6" fill="#fde047" class="fly-up-1"/>
+  <circle cx="780" cy="0" r="1.8" fill="#3fb950" class="fly-up-1"/>
+
+  <circle cx="65" cy="35" r="1.5" fill="#ffffff" class="star-fast"/>
+  <circle cx="190" cy="180" r="2" fill="#f59e0b" class="star-med"/>
+  <circle cx="260" cy="45" r="1.8" fill="#ffffff" class="star-slow"/>
+  <circle cx="320" cy="150" r="1.5" fill="#38bdf8" class="star-fast"/>
+  <circle cx="410" cy="30" r="2" fill="#ffffff" class="star-med"/>
+  <circle cx="580" cy="25" r="1.6" fill="#fde047" class="star-fast"/>
+  <circle cx="640" cy="185" r="2" fill="#ffffff" class="star-slow"/>
+  <circle cx="710" cy="40" r="1.5" fill="#f59e0b" class="star-med"/>
+  <circle cx="830" cy="170" r="2" fill="#a78bfa" class="star-fast"/>
+  <circle cx="945" cy="45" r="1.8" fill="#ffffff" class="star-slow"/>
+
+  <g class="cluster-left">
+    <polygon points="90,120 135,45 170,105 140,160" fill="none" class="line"/>
+    <line x1="135" y1="45" x2="140" y2="160" class="line-white"/>
+    <line x1="90" y1="120" x2="170" y2="105" class="line"/>
+    <circle cx="90" cy="120" r="2.5" fill="#9ca3af"/>
+    <circle cx="135" cy="45" r="2.5" fill="#ffffff"/>
+    <circle cx="170" cy="105" r="2.5" fill="#3fb950"/>
+    <circle cx="140" cy="160" r="3" fill="#f59e0b"/>
+  </g>
+
+  <g class="cluster-right">
+    <polygon points="830,105 885,85 925,125 875,115" fill="none" class="line"/>
+    <line x1="885" y1="85" x2="875" y2="115" class="line-white"/>
+    <circle cx="830" cy="105" r="2" fill="#9ca3af"/>
+    <circle cx="885" cy="85" r="2.5" fill="#ffffff"/>
+    <circle cx="925" cy="125" r="2" fill="#f59e0b"/>
+    <circle cx="875" cy="115" r="2.5" fill="#38bdf8"/>
+  </g>
+
+  <text x="500" y="102" class="title">BAKHTIYOROV SHOKHRUKH</text>
+  <text x="500" y="148" class="subtitle">Frontend Developer • Uzbekistan</text>
+</svg>
