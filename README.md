@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="stars-banner.svg?raw=true" alt="BAKHTIYOROV SHOKHRUKH" width="100%" />
+  <img src="https://githubusercontent.com" alt="BAKHTIYOROV SHOKHRUKH" width="100%" />
 </div>
+
 
 <div align="center">
 
