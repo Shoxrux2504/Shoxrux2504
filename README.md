@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="./banner.svg" alt="BAKHTIYOROV SHOKHRUKH" width="100%" />
+  <img src="header.svg" alt="BAKHTIYOROV SHOKHRUKH" width="100%" />
 </div>
+
 
 
 ## 👨‍💻 About me
