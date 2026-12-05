@@ -1,5 +1,15 @@
 <div align="center">
-  <img src="header.svg" alt="BAKHTIYOROV SHOKHRUKH" width="100%" />
+  <img src="stars-banner.svg" alt="BAKHTIYOROV SHOKHRUKH" width="100%" />
+</div>
+
+<div align="center">
+
+  <img src="https://demolab.com" alt="Typing SVG" />
+
+  ![Focus](https://shields.io)
+  ![Learning](https://shields.io)
+  ![Status](https://shields.io)
+
 </div>
 
 ## 👨‍💻 About me
