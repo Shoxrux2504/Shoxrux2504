@@ -21,12 +21,10 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Webflow](https://img.shields.io/badge/Webflow-146EF5?style=for-the-badge&logo=webflow&logoColor=white)
 
-## 📊 GitHub stats
+## 📊 GitHub
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shoxrux2504&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f59e0b&icon_color=c2410c&text_color=ffffff" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shoxrux2504&layout=compact&hide_border=true&bg_color=0d1117&title_color=f59e0b&text_color=ffffff" />
-</p>
+![Followers](https://img.shields.io/github/followers/Shoxrux2504?style=for-the-badge&logo=github&color=f59e0b&labelColor=0d1117)
+![Profile views](https://komarev.com/ghpvc/?username=Shoxrux2504&style=for-the-badge&color=c2410c&labelColor=0d1117)
 
 ## 💼 Let's work together
 
