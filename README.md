@@ -47,12 +47,3 @@ const developer = {
 ## 💼 Let's work together
 
 [Upwork](https://www.upwork.com/freelancers/YOUR-LINK) · [GitHub](https://github.com/Shoxrux2504)
-
-## 📅 Contributions
-
-![Isocalendar](https://metrics.lecoq.io/Shoxrux2504?isocalendar=1&isocalendar.duration=full-year&base=0)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shoxrux2504/Shoxrux2504/output/github-snake-dark.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/Shoxrux2504/Shoxrux2504/output/github-snake.svg" />
-</picture>
